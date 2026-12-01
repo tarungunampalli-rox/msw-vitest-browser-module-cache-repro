@@ -1,0 +1,17 @@
+{
+  "name": "msw-vitest-browser-module-cache-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node scripts/run.mjs",
+    "test:none": "node scripts/run.mjs none",
+    "test:msw": "node scripts/run.mjs msw",
+    "test:msw-bypass": "node scripts/run.mjs msw-bypass"
+  },
+  "devDependencies": {
+    "@vitest/browser-playwright": "5.1.2",
+    "msw": "3.0.8",
+    "playwright": "1.65.1",
+    "vitest": "5.1.2"
+  }
+}
